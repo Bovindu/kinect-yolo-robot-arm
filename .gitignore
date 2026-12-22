@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+kinect_env/
+
+# Model weights and training output (large; share via GitHub Releases or Git LFS)
+*.pt
+*.onnx
+runs/
+
+# Calibration output
+*.npz
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store

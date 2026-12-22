@@ -1,0 +1,13 @@
+# Python packages (use Python 3.11 or 3.12; PyTorch wheels can lag behind the newest Python)
+#
+# NOT on PyPI: the `freenect` module. Build libfreenect from source (see README).
+#
+# IMPORTANT: ultralytics pulls in the full `opencv-python`, which ships its own Qt
+# and breaks PyQt5 ("Could not load the Qt platform plugin xcb"). After installing,
+# run:   pip uninstall -y opencv-python opencv-python-headless
+#        pip install opencv-python-headless
+numpy
+opencv-python-headless
+pyserial
+PyQt5
+ultralytics
